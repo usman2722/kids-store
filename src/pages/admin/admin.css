@@ -1,0 +1,102 @@
+/* Admin Dashboard - Option A: Modern Sidebar + Cards */
+
+.admin-page {
+  background: #f7f8fa;
+  min-height: 100vh;
+}
+
+.admin-sidebar {
+  border: none;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  border-radius: 12px;
+  height: 100%;
+}
+
+.sidebar-title {
+  font-weight: 600;
+}
+
+.sidebar-menu .list-group-item {
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.05s ease;
+}
+
+.sidebar-menu .list-group-item:hover {
+  background: #f1f5ff;
+}
+
+.sidebar-menu .list-group-item.active {
+  background: #0d6efd;
+  color: #fff;
+}
+
+.admin-content .card {
+  border: none;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  border-radius: 12px;
+}
+
+.table thead th {
+  font-weight: 600;
+  color: #6b7280;
+  border-bottom-color: #e5e7eb !important;
+}
+
+.table td, .table th {
+  vertical-align: middle;
+}
+
+.badge.bg-primary {
+  background-color: #0d6efd !important;
+}
+
+/* Sticky sidebar on larger screens */
+@media (min-width: 992px) {
+  .admin-sidebar {
+    position: sticky;
+    top: 80px;
+  }
+}
+
+/* Dark sidebar variant */
+.admin-sidebar-dark {
+  background: #021f5f; /* requested dark blue */
+  color: #e5e7eb; /* gray-200 */
+  border-radius: 14px;
+  min-height: 100vh; /* full page height */
+}
+
+.admin-sidebar-dark .sidebar-title { color: #ffffff; }
+
+.admin-sidebar-dark .sidebar-menu .list-group-item {
+  background: transparent;
+  color: #cbd5e1; /* slate-300 */
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.admin-sidebar-dark .sidebar-menu .list-group-item:hover {
+  background: rgba(255,255,255,0.10);
+  color: #ffffff;
+}
+
+.admin-sidebar-dark .sidebar-menu .list-group-item.active {
+  background: #0d6efd; /* bootstrap primary for contrast on dark blue */
+  border-color: #0d6efd;
+  color: #ffffff;
+}
+
+/* KPI card tweaks */
+.admin-content .card {
+  border: none;
+  border-radius: 14px;
+}
+
+.admin-dashboard-home .card {
+  background: #ffffff;
+}
+
+.admin-dashboard-home .h4 { font-weight: 700; }
